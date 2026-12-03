@@ -1,5 +1,7 @@
 # WP5f range-only prior replay — v1
 
+**FROZEN / COMPLETE (3 December 2026):** See [RESULTS_FREEZE_2026_12_03.md](RESULTS_FREEZE_2026_12_03.md) for the completed three-reference experiment and audit. The original instructions and preliminary evidence below are retained for provenance. No additional run required.
+
 3 December 2026. **Partial execution: fresh-reference prediction and CMMS completed; historical prediction pending the original frozen historical CSV.** No manuscript changes. PROTOCOL.md records the fixed rule and comparisons specified before acquisition replay. The generic prior is not an empirically calibrated distribution or a replacement for the existing sensitivity study.
 
 ## Run from the repository
