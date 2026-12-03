@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "source": "Pasted text(20261203-143902).txt, lines 640–837",
+  "aggregate_rows": 54,
+  "contrast_rows": 87,
+  "audit_rows": 54,
+  "trajectories": 158400,
+  "terminal_decisions": 2059200,
+  "max_absolute_contrast_reconciliation_error": 1.734723475976807e-18,
+  "max_absolute_relative_difference_error": 3.3306690738754696e-16,
+  "reported_numerical_audit_maxima": {
+    "max_posterior_error": 1.1657341758564144e-15,
+    "max_finite_error": 4.440892098500626e-16,
+    "max_gain_error": 6.938893903907228e-18
+  },
+  "block_se_ratio": {
+    "median": 0.9692916951627147,
+    "mean": 0.9392211835084289,
+    "min": 0.39616267984994663,
+    "max": 1.4306975384275078
+  },
+  "scope": "Independent reconciliation of transcribed CSV summaries only; raw trajectory files, original result manifest and hashes not available in this chat."
+}
