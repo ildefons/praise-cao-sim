@@ -1,0 +1,4 @@
+archive,methods,conditions,trajectories,terminal_checks,acquisition_checks,max_regret_error,max_kg_score_gap
+historical,7,12,240,3120,17520,0.0,1.014585325851427e-12
+fresh_reference,7,12,240,3120,17520,2.7755575615628914e-17,1.0132285890196848e-12
+CMMS,6,20,400,5200,43200,0.0,1.0088295949412748e-12

@@ -1,0 +1,34 @@
+{
+  "input_sha256": {
+    "planb_b1_.zip": "21b57187cef0b3bd372aeb69ee4cf944286d68b60241f7a2445581d47c33b18e",
+    "wp3a_cmms_complete_results_v1.zip": "a308a2a59c75b40ec01d55ff1ec6fe74c4f2d83536b1b6ab9bb7733c8df10658",
+    "wp2_results/historical_reconstructed_matrix.csv": "f77eb979fa353cb4285e7a5cd786d3c61885f5f9e26a01ba8b12607697be10ce",
+    "wp2_results/fresh_reference_reconstructed_matrix.csv": "2628e144df4d741da99bbafd86abe717a6d4b9892d4d744b3491df237e6222d5"
+  },
+  "files_sha256": {
+    "CMMS.log": "58416963308b9501b5a65171c2f43585fe6e3f071f6d03f68f2a53b99f914d81",
+    "CMMS_aggregate.csv": "eb39b192984be9daafef1a10db327dfe3430af23dffdd755e4d2d7897b8727cc",
+    "CMMS_budgets.csv": "ea5c581f64ba1f9366170ed9ee30a3628c63c1ac33851a2c888a6b457f3be3e4",
+    "CMMS_contrasts.csv": "ff91ece0c628d7bdb63a7afb2523f7ef599f0c57407ea34ea7d98be83b19aabb",
+    "CMMS_paths.npz": "5fbb8dc6ac27325815e17cf90c0df6461cc1930da0df20e382dba33547123053",
+    "CMMS_terminals.csv": "a8671df486fdb0e4ecb4686f0de660052ca9aea9c265273f0d82339dc2462452",
+    "PROTOCOL.md": "c1e53de284822187910abd94ff88a4a5d2a432bb856765f03f6cb9596114b3a5",
+    "README.md": "8b01fc721f09ea80636ef1b643b9b029197e4cde3e9952724f7c4a4f0151b51b",
+    "audit.py": "ef09fbf7709353415d122845e0a88009dcb620bd628bdca7cc64b03417889ad0",
+    "fresh_reference.log": "b90b0897a462c8deb80e809b7262b4651a08977b5ba1f9cee3b909624e963fa5",
+    "fresh_reference_aggregate.csv": "3e1abcdc1854fae5936aac80d01153854e146dc29708ac9ec882e894f7674196",
+    "fresh_reference_budgets.csv": "68d5e5a0b5ba70dec137f50cbabe4cc9f3c36403e7deb260fe2370e600b4278a",
+    "fresh_reference_contrasts.csv": "b4219012919debc5c2b6e345ceb954ae8f0abc6a3331e91d3152b0b6673f30cd",
+    "fresh_reference_paths.npz": "f53922ba8244a28eeb5b494aeaaea58c4ba1d31e6c87ac0a4929c2da6d682a32",
+    "fresh_reference_terminals.csv": "15050faca7e3e8b030d9b6abc9664ef2d7a8857360687d89c29ff0ff4d73eb43",
+    "frozen_hashes.txt": "d2c3fc08b198d1193c2416475d4a5ec741f4a20cb55941fccba61c2a7eeb69d3",
+    "historical.log": "944ffc3aa8169870cd759d32aadcbb0541c0c5fd9da6eb3620a5c83b5b5683f0",
+    "historical_aggregate.csv": "78d5c6eb85d78d84723e11c5b7687152bc3f6cf256ea46e99a05e58cfe24809a",
+    "historical_budgets.csv": "edafe8c1cefc0093fb1fdd42143c8aee967c253add2e78de726375bdd31def24",
+    "historical_contrasts.csv": "f2148a45e0103a938fbf3eb33a18c8b20b1083d49a60900641feb5402d3f99c7",
+    "historical_paths.npz": "9c35cddfc6031f4c9aac0a605f0f6b30267cac38233a194b6843ade8a2bbe692",
+    "historical_terminals.csv": "bf6d9316870d384ab64cb8b377809a53987f1fae1ecda317206ff4fadcfcdd8d",
+    "replay.py": "f048b61fc38e6a3d4fb8ab7efc65a6010a142a3e30b16e8b28ee84ca31ddb1e4",
+    "ttts.py": "30f1afe68bfbc361bcbadd72ac251024f657a024776ee337a67bd340294d3e07"
+  }
+}

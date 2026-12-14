@@ -1,0 +1,10 @@
+archive,contrast,lower,upper,both_attained_fraction
+historical,kg_balance minus kg_one_step,-5.0,5.0,1.0
+historical,ttts minus kg_one_step,0.0,5.0,1.0
+historical,balanced minus kg_one_step,10.0,20.0,1.0
+fresh_reference,kg_balance minus kg_one_step,-10.0,5.0,1.0
+fresh_reference,ttts minus kg_one_step,-5.0,10.0,1.0
+fresh_reference,balanced minus kg_one_step,20.0,35.0,1.0
+CMMS,kg_balance minus kg_one_step,0.0,14.0,1.0
+CMMS,ttts minus kg_one_step,0.0,14.0,1.0
+CMMS,balanced minus kg_one_step,36.0,50.0,1.0

@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "planb_b1_.zip": "21b57187cef0b3bd372aeb69ee4cf944286d68b60241f7a2445581d47c33b18e",
+    "wp3a_cmms_complete_results_v1.zip": "a308a2a59c75b40ec01d55ff1ec6fe74c4f2d83536b1b6ab9bb7733c8df10658",
+    "wp2_results/historical_reconstructed_matrix.csv": "f77eb979fa353cb4285e7a5cd786d3c61885f5f9e26a01ba8b12607697be10ce",
+    "wp2_results/fresh_reference_reconstructed_matrix.csv": "2628e144df4d741da99bbafd86abe717a6d4b9892d4d744b3491df237e6222d5"
+  },
+  "files_sha256": {
+    "CMMS_matrix.csv": "26f1d9ce66ebbf633175bb65ddef60a0044ffd8a4eded5c8726e29e5fe0ca482",
+    "README.md": "c9b5f08f97d9c1d5e315627bc39a3d6c51219386f241923dd43dc3f482a6b1a9",
+    "archived_aggregate.csv": "db4c8f2c9455f4bff694bbdf6960ba419c3956a9daf19fb5649388547c8a9154",
+    "audit.csv": "2df1fc162e66a82378f2e7c7f70328feda34529eb396ce5ee7bc95124f196367",
+    "audit.py": "ef09fbf7709353415d122845e0a88009dcb620bd628bdca7cc64b03417889ad0",
+    "fresh_reference_matrix.csv": "2628e144df4d741da99bbafd86abe717a6d4b9892d4d744b3491df237e6222d5",
+    "historical_matrix.csv": "f77eb979fa353cb4285e7a5cd786d3c61885f5f9e26a01ba8b12607697be10ce",
+    "mechanisms.csv": "83627c29c85d4a9f4e9d37f5b8789a705252f3d8ce5942627beb714bb4ec3c9a",
+    "run.log": "c2b70f40bd34bd03b760740f8ad00bd4638d6e3246352507847b99b87a1ca503"
+  }
+}

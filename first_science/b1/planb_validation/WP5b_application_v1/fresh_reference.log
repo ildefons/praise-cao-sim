@@ -1,0 +1,4 @@
+REPLAY PASS fresh_reference ttts 240
+REPLAY PASS fresh_reference kg_balance 240
+ENDPOINT AUDIT PASS fresh_reference 6240 0
+PASS fresh_reference

@@ -1,0 +1,3 @@
+AUDIT PASS {'archive': 'historical', 'methods': 7, 'conditions': 12, 'trajectories': 240, 'terminal_checks': 3120, 'acquisition_checks': 17520, 'max_regret_error': 0.0, 'max_kg_score_gap': np.float64(1.014585325851427e-12)}
+AUDIT PASS {'archive': 'fresh_reference', 'methods': 7, 'conditions': 12, 'trajectories': 240, 'terminal_checks': 3120, 'acquisition_checks': 17520, 'max_regret_error': np.float64(2.7755575615628914e-17), 'max_kg_score_gap': np.float64(1.0132285890196848e-12)}
+AUDIT PASS {'archive': 'CMMS', 'methods': 6, 'conditions': 20, 'trajectories': 400, 'terminal_checks': 5200, 'acquisition_checks': 43200, 'max_regret_error': 0.0, 'max_kg_score_gap': np.float64(1.0088295949412748e-12)}
