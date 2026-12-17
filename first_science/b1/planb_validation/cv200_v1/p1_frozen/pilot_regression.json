@@ -1,0 +1,81 @@
+{
+  "legacy_controls": [
+    {
+      "archive_sha256": "9c35cddfc6031f4c9aac0a605f0f6b30267cac38233a194b6843ade8a2bbe692",
+      "case": "kg_balance",
+      "reference": "historical"
+    },
+    {
+      "archive_sha256": "9c35cddfc6031f4c9aac0a605f0f6b30267cac38233a194b6843ade8a2bbe692",
+      "case": "ttts",
+      "reference": "historical"
+    },
+    {
+      "archive_sha256": "f53922ba8244a28eeb5b494aeaaea58c4ba1d31e6c87ac0a4929c2da6d682a32",
+      "case": "kg_balance",
+      "reference": "fresh"
+    },
+    {
+      "archive_sha256": "f53922ba8244a28eeb5b494aeaaea58c4ba1d31e6c87ac0a4929c2da6d682a32",
+      "case": "ttts",
+      "reference": "fresh"
+    },
+    {
+      "archive_sha256": "5fbb8dc6ac27325815e17cf90c0df6461cc1930da0df20e382dba33547123053",
+      "case": "kg_balance",
+      "reference": "cmms"
+    },
+    {
+      "archive_sha256": "5fbb8dc6ac27325815e17cf90c0df6461cc1930da0df20e382dba33547123053",
+      "case": "ttts",
+      "reference": "cmms"
+    }
+  ],
+  "wp5h_exact": [
+    {
+      "archive_sha256": "041553858fff735e59cb2f00aa7ff8d4e49809d66d8adca719c9434bdf578d64",
+      "case": "F",
+      "reference": "historical"
+    },
+    {
+      "archive_sha256": "d6efb071411aa2e3ab4640369a44b8a2a111a7f6259fbafcf0e4362c505ed0bb",
+      "case": "D",
+      "reference": "historical"
+    },
+    {
+      "archive_sha256": "041553858fff735e59cb2f00aa7ff8d4e49809d66d8adca719c9434bdf578d64",
+      "case": "eta0",
+      "reference": "historical"
+    },
+    {
+      "archive_sha256": "74068296879d67b77a91c32f887677c1c02d00c990a6f05141a18bb9f5cc69a2",
+      "case": "F",
+      "reference": "fresh"
+    },
+    {
+      "archive_sha256": "58af2108731b0b397f7d58eb423fe20fe00d753cee217d0841c1c601b250dcf7",
+      "case": "D",
+      "reference": "fresh"
+    },
+    {
+      "archive_sha256": "74068296879d67b77a91c32f887677c1c02d00c990a6f05141a18bb9f5cc69a2",
+      "case": "eta0",
+      "reference": "fresh"
+    },
+    {
+      "archive_sha256": "635aa65a2bea68f10b37b33abbdd9baef139efb1e4e5f0e94c3b71868fb3df0d",
+      "case": "F",
+      "reference": "cmms"
+    },
+    {
+      "archive_sha256": "4508174c851f87e23a39330308b0578867a29c88d0104fbeffd37718ecc95e9c",
+      "case": "D",
+      "reference": "cmms"
+    },
+    {
+      "archive_sha256": "635aa65a2bea68f10b37b33abbdd9baef139efb1e4e5f0e94c3b71868fb3df0d",
+      "case": "eta0",
+      "reference": "cmms"
+    }
+  ]
+}
