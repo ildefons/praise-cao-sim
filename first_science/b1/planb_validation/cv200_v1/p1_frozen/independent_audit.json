@@ -1,0 +1,35 @@
+{
+  "status": "CV200_P1_FREEZE_AUDIT_PASS",
+  "source_status": {
+    "historical": "committed_recovered_matrix_export",
+    "fresh": "original_hash_verified",
+    "cmms": "committed_recovered_matrix_export"
+  },
+  "verified_raw_files": 180,
+  "new_paths": 52800,
+  "new_terminal_decisions": 686400,
+  "regret_reconstruction_max_abs_error": {
+    "historical": 5.551115123125783e-17,
+    "fresh": 0,
+    "cmms": 2.7755575615628914e-17
+  },
+  "baseline_regenerated_blocks": 60,
+  "summary_rows": [
+    24,
+    312,
+    240,
+    24,
+    27
+  ],
+  "maximum_summary_absolute_error_excluding_df": 3.469446951953614e-18,
+  "provided_regression_record_checks": 15,
+  "manifest_sha256": "3f1902bed4d49e5762037126ccdb7648dc0e834343de155965864e0175cc04f7",
+  "audit_environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "uploaded_archive_sha256": "bb731a2b96ee0d7e00eb7401ff8052f8ec8d6b12409f64f6691a854039acd50b",
+  "archive_scope": "New P1 raw blocks (180 NPZ), manifest, plan, pilot regression and five summaries; original WP5h NPZs not included."
+}
