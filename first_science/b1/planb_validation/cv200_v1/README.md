@@ -97,3 +97,5 @@ Require 200 accepted repetitions for every retained start/configuration/budget, 
 ## P4 and P5 | frozen 17 December 2026
 
 Both stages passed all ten host blocks and independent verification. See the [freeze record](p45_frozen/FREEZE.md), [audit](p45_frozen/independent_audit.json), [verifier](verify_p45_freeze.py) and [protocol](P45_PROTOCOL.md). The one-condition start remains the default. Equalizing scheduling run counts preserves the observed ordering of all nine policies. P0 through P5 are complete. The manuscript still requires consolidation against the frozen evidence.
+
+See the [scientific synthesis for v0.314](synthesis/README.md) for claims, scope, derived budget comparisons and the manuscript revision map.
