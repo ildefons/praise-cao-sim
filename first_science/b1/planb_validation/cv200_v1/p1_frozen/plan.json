@@ -1,0 +1,125 @@
+{
+  "contrasts": [
+    [
+      "controls",
+      "kg_balance-D",
+      "kg_balance",
+      "D",
+      false
+    ],
+    [
+      "controls",
+      "kg_balance-F",
+      "kg_balance",
+      "F",
+      false
+    ],
+    [
+      "controls",
+      "ttts-F",
+      "ttts",
+      "F",
+      false
+    ],
+    [
+      "factor",
+      "W-D",
+      "factor_W",
+      "D",
+      true
+    ],
+    [
+      "factor",
+      "G-D",
+      "factor_G",
+      "D",
+      true
+    ],
+    [
+      "factor",
+      "F-W",
+      "F",
+      "factor_W",
+      true
+    ],
+    [
+      "factor",
+      "F-G",
+      "F",
+      "factor_G",
+      true
+    ],
+    [
+      "sharing",
+      "eta05-eta0",
+      "eta05",
+      "F",
+      true
+    ],
+    [
+      "sharing",
+      "eta1-eta0",
+      "eta1",
+      "F",
+      true
+    ]
+  ],
+  "control_ids": {
+    "kg_balance": 100,
+    "ttts": 101
+  },
+  "legacy_source_hashes": {
+    "cmms": "5fbb8dc6ac27325815e17cf90c0df6461cc1930da0df20e382dba33547123053",
+    "fresh": "f53922ba8244a28eeb5b494aeaaea58c4ba1d31e6c87ac0a4929c2da6d682a32",
+    "historical": "9c35cddfc6031f4c9aac0a605f0f6b30267cac38233a194b6843ade8a2bbe692"
+  },
+  "new_cases": [
+    "kg_balance",
+    "ttts",
+    "factor_W",
+    "factor_G",
+    "eta05",
+    "eta1"
+  ],
+  "pinned_blobs": {
+    "WP5b_application_v1/audit.py": "68d2f2c8b2195783296a1da8f4f96db3fe39c677",
+    "WP5b_application_v1/replay.py": "a8a7c9c002ee9b90f210f19621ac1d214a57812a",
+    "WP5b_application_v1/ttts.py": "2c42bfc98c21364319f59f3559058c146cda6a56",
+    "wp5f_range_prior_v1/replay.py": "29aceae5e1949ae0b8029d1a166e0a4db5286034",
+    "wp5g_cross_method_v1/replay.py": "ca94ac7757ddc1778c98b1ef144c1cb30cb0ae80",
+    "wp5h_precision_v1/replay.py": "7b4a3ee6f9325fd12e18a17374caa9c5cb1a1df4"
+  },
+  "preflight_sha256": "50214461cf8ccd9d7dd62fa3e78544ab76fed3a8eda6ab727145305bec4bc913",
+  "protocol_sha256": "414bc860f390ff046c702c66aefe40842c61efd9b4c9e86b666091eea60864f2",
+  "refs": {
+    "cmms": "882c7d512a957b1ddb40dec4d4fc6d9b429407a94aa2bb0158b7c3003104ea7e",
+    "fresh": "5c81f50af9fad98596f0eac17ec3e9afc7848661acf476740af48663119606a3",
+    "historical": "0b58b7b6ff7489aec169a36c88a166fdb75b88e5089f14b1a610721581bb314d"
+  },
+  "reps_per_block": 20,
+  "reused": {
+    "D": "exchangeable",
+    "F": "additive"
+  },
+  "roots": [
+    2026120300,
+    2026120301,
+    2026120302,
+    2026120303,
+    2026120304,
+    2026120305,
+    2026120306,
+    2026120307,
+    2026120308,
+    2026120309
+  ],
+  "script_sha256": "2c67e11b4ee875a310b409cad2b107110933cf16b8330d584b8dab8ab266098f",
+  "versions": {
+    "numpy": "2.2.5",
+    "pandas": "2.3.3",
+    "python": "3.10.20",
+    "scipy": "1.15.3"
+  },
+  "wp5h_manifest": "dcf06709b7d49993744edbe3d75602f7bb78e9434f416f96b49c064faa527030",
+  "wp5h_plan": "2479a9d69b01d52c30f184b7a1a99921af021a840369c8d234867c0e3eb43c1d"
+}
