@@ -73,7 +73,7 @@ Before production, freeze case definitions and contrasts, confirm new IDs do not
 
 ## Stage P2: remaining original comparison policies
 
-P2 runner [p2.py](p2.py) and execution contract [P2_PROTOCOL.md](P2_PROTOCOL.md) are ready for the original-host pilot. Follow the self-test and pilot commands in the protocol, then review the pilot gate before completing the remaining nine blocks.
+P2 is complete and frozen, with all 200 repetitions per start accepted. See [freeze record](p2_frozen/FREEZE.md), [independent audit](p2_frozen/independent_audit.json), and [execution contract](P2_PROTOCOL.md).
 
 - Informed (one nested path).
 - Joint, adaptive and uniform Top2 (each budget-specific, 13 independent budget histories per start/repetition, preserving original matched streams within the specified Top2 family).
@@ -99,4 +99,4 @@ Use per-initial-condition stratification (all starts equally weighted) and prese
 
 Require 200 accepted repetitions for every retained start/configuration/budget, no missing or duplicated episodes, complete manifest and input/code hashes, valid terminal scoring, reproducibility/regression checks, and independent summary validation. Retain all results in the new evidence package, including null and unfavorable outcomes. Before editing the manuscript, verify all updated numbers and claims against this single evidence register. Rebuild the experimental sections, tables, figures, appendices and conclusions around scientific questions rather than work-package chronology. Disclose the earlier exploratory development and the fact the design was consolidated after observing preliminary results; the final campaign is not prospective preregistration.
 
-**Current status (17 December 2026):** P0 passed on the execution host. P1 completed all ten blocks (200 repetitions per start), and the uploaded archive passed independent verification. P1 is frozen; see [freeze record](p1_frozen/FREEZE.md) and [independent audit](p1_frozen/independent_audit.json). P2 is next; P3 scope remains to be approved. No changes to the WP5h archive or manuscript.
+**Current status (17 December 2026):** P0 passed on the execution host. P1 completed all ten blocks (200 repetitions per start), and the uploaded archive passed independent verification. P1 is frozen; see [freeze record](p1_frozen/FREEZE.md) and [independent audit](p1_frozen/independent_audit.json). P2 completed all ten blocks and is frozen after independent summary and sampled selector verification; P3 scope remains to be approved. No changes to the WP5h archive or manuscript.

@@ -1,0 +1,39 @@
+{
+  "status": "CV200_P2_FREEZE_AUDIT_PASS",
+  "source_status": {
+    "historical": "committed_recovered_matrix_export",
+    "fresh": "original_hash_verified",
+    "cmms": "committed_recovered_matrix_export"
+  },
+  "verified_raw_files": 1200,
+  "new_paths": 352000,
+  "new_terminal_decisions": 457600,
+  "regret_reconstruction_max_abs_error": {
+    "historical": 5.551115123125783e-17,
+    "fresh": 0.0,
+    "cmms": 2.7755575615628914e-17
+  },
+  "independent_sampled_paths": 1200,
+  "independent_sampled_acquisition_actions": 52850,
+  "independent_sampled_terminal_recommendations": 1560,
+  "baseline_regenerated_blocks": 150,
+  "summary_rows": [
+    27,
+    351,
+    270,
+    27,
+    15
+  ],
+  "maximum_summary_absolute_error_excluding_df": 3.469446951953614e-18,
+  "maximum_df_error": 7.275957614183426e-12,
+  "provided_regression_record_checks": 120,
+  "manifest_sha256": "41b6eeab48f5d6874778d7c1d4e382eda7540277276c39151be77410195381b3",
+  "audit_environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "archive_scope": "New P2 raw blocks; original WP5h comparator paths not included.",
+  "uploaded_archive_sha256": "c81dbc9ef853ef7b29b96b16839b5c2bbd7c1a4e11e787e32a2bc1cb9622b857"
+}
