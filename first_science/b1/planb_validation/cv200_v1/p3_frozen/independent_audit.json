@@ -1,0 +1,34 @@
+{
+  "status": "CV200_P3_AUDIT_PASS",
+  "manifest_sha256": "371f1d1b72c21017cc3eabe4c3d3447aa2dcd0a25dba5cfaeda47a171747529e",
+  "reference_sources": {
+    "historical": "committed_recovered_matrix_export",
+    "fresh": "original_hash_verified",
+    "cmms": "committed_recovered_matrix_export"
+  },
+  "verified_rows": {
+    "aggregate": 378,
+    "audit": 378,
+    "curves": 4914,
+    "block_means": 3780,
+    "within_prior_contrasts": 336,
+    "prior_vs_base_contrasts": 351,
+    "robustness": 42
+  },
+  "new_files": 17550,
+  "p2_files": 1200,
+  "regenerated_wp5h_files": 150,
+  "new_histories_and_terminals": [
+    5148000,
+    13384800
+  ],
+  "base_histories_and_terminals": [
+    396000,
+    1029600
+  ],
+  "maximum_scoring_difference": 5.551115123125783e-17,
+  "block09_sample_paths": 1755,
+  "selector_actions": 85215,
+  "sampled_recommendations": 4563,
+  "verifier_sha256": "eed9021631eca36e593fe2bbefe63909225d030616a886cf7505316e2d5b7e1c"
+}

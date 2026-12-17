@@ -1,0 +1,547 @@
+{
+  "allocation_contrasts": {
+    "family_size": 42,
+    "global_family_size": 336,
+    "left": "kg_two_stage_adaptive",
+    "paired": false,
+    "right": [
+      "random",
+      "balanced",
+      "kg_one_step",
+      "kg_two_stage_uniform",
+      "informed",
+      "budgeted_top2",
+      "top2_two_stage_adaptive",
+      "top2_two_stage_uniform"
+    ]
+  },
+  "grid_blobs": {
+    "b1_prior_sensitivity_replay_v1.py": "9676ffd08fa321aeb6737ca56a5d9589b6865ea4",
+    "wp3a_cmms_replay.py": "65c1503aed9a49a7049b02e71954697d74a28d5c"
+  },
+  "nested": [
+    "random",
+    "balanced",
+    "kg_one_step",
+    "kg_two_stage_adaptive",
+    "kg_two_stage_uniform",
+    "informed"
+  ],
+  "new_paths": 5148000,
+  "new_terminal_decisions": 13384800,
+  "p1_manifest": "3f1902bed4d49e5762037126ccdb7648dc0e834343de155965864e0175cc04f7",
+  "p2_manifest": "41b6eeab48f5d6874778d7c1d4e382eda7540277276c39151be77410195381b3",
+  "p2_sha256": "3159af6fea51324044375a1cbb85e978f215c8bbab942eee5f3eab1af3473acc",
+  "pinned_blobs": {
+    "b1_budget_comparison_v1.py": "b433e7d01da10dcad3448eedeea544ba7cefb33c",
+    "b1_condition_selection_controlled_v1.py": "a512c2ae3ddd182cf399a06f8089b3f9b61675a3",
+    "b1_kg_one_step_v1.py": "69878a751afefd79f4e84521ac438af45f695c19",
+    "extend_b1_original_nine_policy_budgets_v1.py": "d50c9086beb18e12d6db8be69c81ff539d9e6e1c",
+    "wp3a_policy_core.py": "517f6e1d34da02d788e1585b91ea599cfe25f298",
+    "wp5f_range_prior_v1/replay.py": "29aceae5e1949ae0b8029d1a166e0a4db5286034",
+    "wp5h_precision_v1/replay.py": "7b4a3ee6f9325fd12e18a17374caa9c5cb1a1df4"
+  },
+  "policies": [
+    "random",
+    "balanced",
+    "kg_one_step",
+    "kg_two_stage_adaptive",
+    "kg_two_stage_uniform",
+    "informed",
+    "budgeted_top2",
+    "top2_two_stage_adaptive",
+    "top2_two_stage_uniform"
+  ],
+  "preflight_sha256": "50214461cf8ccd9d7dd62fa3e78544ab76fed3a8eda6ab727145305bec4bc913",
+  "prior_contrasts": {
+    "family_size": 39,
+    "global_family_size": 351,
+    "left": "scenario",
+    "paired": true,
+    "right": "base"
+  },
+  "protocol_sha256": "c6f5256736bf55897b2e658862b18147ea3e3271310813a9013d2944c0228725",
+  "refs": {
+    "cmms": "882c7d512a957b1ddb40dec4d4fc6d9b429407a94aa2bb0158b7c3003104ea7e",
+    "fresh": "5c81f50af9fad98596f0eac17ec3e9afc7848661acf476740af48663119606a3",
+    "historical": "0b58b7b6ff7489aec169a36c88a166fdb75b88e5089f14b1a610721581bb314d"
+  },
+  "reps_per_block": 20,
+  "reused_paths": 396000,
+  "reused_terminal_decisions": 1029600,
+  "roots": [
+    2026120300,
+    2026120301,
+    2026120302,
+    2026120303,
+    2026120304,
+    2026120305,
+    2026120306,
+    2026120307,
+    2026120308,
+    2026120309
+  ],
+  "scenarios": [
+    "base",
+    "intercept_half",
+    "intercept_double",
+    "world_half",
+    "world_double",
+    "graph_half",
+    "graph_double",
+    "noise_half",
+    "noise_double",
+    "world_graph_swap",
+    "all_prior_half",
+    "all_prior_double",
+    "mean_low",
+    "mean_high"
+  ],
+  "script_sha256": "7eb99689107f38412ccefddb7242f0b5bad04425603a61b55720081147957943",
+  "settings": {
+    "cmms": {
+      "all_prior_double": {
+        "original_name": "all_prior_double",
+        "params": [
+          0.4,
+          0.24,
+          0.16,
+          0.09,
+          0.5
+        ]
+      },
+      "all_prior_half": {
+        "original_name": "all_prior_half",
+        "params": [
+          0.1,
+          0.06,
+          0.04,
+          0.09,
+          0.5
+        ]
+      },
+      "base": {
+        "original_name": "base",
+        "params": [
+          0.2,
+          0.12,
+          0.08,
+          0.09,
+          0.5
+        ]
+      },
+      "graph_double": {
+        "original_name": "pattern_double",
+        "params": [
+          0.2,
+          0.12,
+          0.16,
+          0.09,
+          0.5
+        ]
+      },
+      "graph_half": {
+        "original_name": "pattern_half",
+        "params": [
+          0.2,
+          0.12,
+          0.04,
+          0.09,
+          0.5
+        ]
+      },
+      "intercept_double": {
+        "original_name": "intercept_double",
+        "params": [
+          0.4,
+          0.12,
+          0.08,
+          0.09,
+          0.5
+        ]
+      },
+      "intercept_half": {
+        "original_name": "intercept_half",
+        "params": [
+          0.1,
+          0.12,
+          0.08,
+          0.09,
+          0.5
+        ]
+      },
+      "mean_high": {
+        "original_name": "mean_high",
+        "params": [
+          0.2,
+          0.12,
+          0.08,
+          0.09,
+          0.7
+        ]
+      },
+      "mean_low": {
+        "original_name": "mean_low",
+        "params": [
+          0.2,
+          0.12,
+          0.08,
+          0.09,
+          0.3
+        ]
+      },
+      "noise_double": {
+        "original_name": "noise_double",
+        "params": [
+          0.2,
+          0.12,
+          0.08,
+          0.18,
+          0.5
+        ]
+      },
+      "noise_half": {
+        "original_name": "noise_half",
+        "params": [
+          0.2,
+          0.12,
+          0.08,
+          0.045,
+          0.5
+        ]
+      },
+      "world_double": {
+        "original_name": "configuration_double",
+        "params": [
+          0.2,
+          0.24,
+          0.08,
+          0.09,
+          0.5
+        ]
+      },
+      "world_graph_swap": {
+        "original_name": "factor_swap",
+        "params": [
+          0.2,
+          0.08,
+          0.12,
+          0.09,
+          0.5
+        ]
+      },
+      "world_half": {
+        "original_name": "configuration_half",
+        "params": [
+          0.2,
+          0.06,
+          0.08,
+          0.09,
+          0.5
+        ]
+      }
+    },
+    "fresh": {
+      "all_prior_double": {
+        "original_name": "all_prior_double",
+        "params": [
+          0.24,
+          0.14,
+          0.09,
+          0.055,
+          0.17
+        ]
+      },
+      "all_prior_half": {
+        "original_name": "all_prior_half",
+        "params": [
+          0.06,
+          0.035,
+          0.0225,
+          0.055,
+          0.17
+        ]
+      },
+      "base": {
+        "original_name": "base",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "graph_double": {
+        "original_name": "graph_double",
+        "params": [
+          0.12,
+          0.07,
+          0.09,
+          0.055,
+          0.17
+        ]
+      },
+      "graph_half": {
+        "original_name": "graph_half",
+        "params": [
+          0.12,
+          0.07,
+          0.0225,
+          0.055,
+          0.17
+        ]
+      },
+      "intercept_double": {
+        "original_name": "intercept_double",
+        "params": [
+          0.24,
+          0.07,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "intercept_half": {
+        "original_name": "intercept_half",
+        "params": [
+          0.06,
+          0.07,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "mean_high": {
+        "original_name": "mean_high",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.055,
+          0.24
+        ]
+      },
+      "mean_low": {
+        "original_name": "mean_low",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.055,
+          0.1
+        ]
+      },
+      "noise_double": {
+        "original_name": "noise_double",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.11,
+          0.17
+        ]
+      },
+      "noise_half": {
+        "original_name": "noise_half",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.0275,
+          0.17
+        ]
+      },
+      "world_double": {
+        "original_name": "world_double",
+        "params": [
+          0.12,
+          0.14,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "world_graph_swap": {
+        "original_name": "world_graph_swap",
+        "params": [
+          0.12,
+          0.045,
+          0.07,
+          0.055,
+          0.17
+        ]
+      },
+      "world_half": {
+        "original_name": "world_half",
+        "params": [
+          0.12,
+          0.035,
+          0.045,
+          0.055,
+          0.17
+        ]
+      }
+    },
+    "historical": {
+      "all_prior_double": {
+        "original_name": "all_prior_double",
+        "params": [
+          0.24,
+          0.14,
+          0.09,
+          0.055,
+          0.17
+        ]
+      },
+      "all_prior_half": {
+        "original_name": "all_prior_half",
+        "params": [
+          0.06,
+          0.035,
+          0.0225,
+          0.055,
+          0.17
+        ]
+      },
+      "base": {
+        "original_name": "base",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "graph_double": {
+        "original_name": "graph_double",
+        "params": [
+          0.12,
+          0.07,
+          0.09,
+          0.055,
+          0.17
+        ]
+      },
+      "graph_half": {
+        "original_name": "graph_half",
+        "params": [
+          0.12,
+          0.07,
+          0.0225,
+          0.055,
+          0.17
+        ]
+      },
+      "intercept_double": {
+        "original_name": "intercept_double",
+        "params": [
+          0.24,
+          0.07,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "intercept_half": {
+        "original_name": "intercept_half",
+        "params": [
+          0.06,
+          0.07,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "mean_high": {
+        "original_name": "mean_high",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.055,
+          0.24
+        ]
+      },
+      "mean_low": {
+        "original_name": "mean_low",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.055,
+          0.1
+        ]
+      },
+      "noise_double": {
+        "original_name": "noise_double",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.11,
+          0.17
+        ]
+      },
+      "noise_half": {
+        "original_name": "noise_half",
+        "params": [
+          0.12,
+          0.07,
+          0.045,
+          0.0275,
+          0.17
+        ]
+      },
+      "world_double": {
+        "original_name": "world_double",
+        "params": [
+          0.12,
+          0.14,
+          0.045,
+          0.055,
+          0.17
+        ]
+      },
+      "world_graph_swap": {
+        "original_name": "world_graph_swap",
+        "params": [
+          0.12,
+          0.045,
+          0.07,
+          0.055,
+          0.17
+        ]
+      },
+      "world_half": {
+        "original_name": "world_half",
+        "params": [
+          0.12,
+          0.035,
+          0.045,
+          0.055,
+          0.17
+        ]
+      }
+    }
+  },
+  "streams": "exact parent policy IDs, same seeds across prior settings; budget-specific only for Top2",
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "top2": [
+    "budgeted_top2",
+    "top2_two_stage_adaptive",
+    "top2_two_stage_uniform"
+  ],
+  "versions": {
+    "numpy": "2.2.5",
+    "python": "3.10.20",
+    "scipy": "1.15.3"
+  },
+  "wp5h_manifest": "dcf06709b7d49993744edbe3d75602f7bb78e9434f416f96b49c064faa527030",
+  "wp5h_plan": "2479a9d69b01d52c30f184b7a1a99921af021a840369c8d234867c0e3eb43c1d"
+}
