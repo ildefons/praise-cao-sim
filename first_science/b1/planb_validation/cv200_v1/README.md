@@ -73,6 +73,8 @@ Before production, freeze case definitions and contrasts, confirm new IDs do not
 
 ## Stage P2: remaining original comparison policies
 
+P2 runner [p2.py](p2.py) and execution contract [P2_PROTOCOL.md](P2_PROTOCOL.md) are ready for the original-host pilot. Follow the self-test and pilot commands in the protocol, then review the pilot gate before completing the remaining nine blocks.
+
 - Informed (one nested path).
 - Joint, adaptive and uniform Top2 (each budget-specific, 13 independent budget histories per start/repetition, preserving original matched streams within the specified Top2 family).
 
