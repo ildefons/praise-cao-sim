@@ -25,7 +25,7 @@ Use one nested acquisition path per start/repetition for budget-independent poli
 
 Evidence already available (subject to preflight): WP5h provides 18 configurations in each reference, 54 reference–configuration combinations, 158,400 nested histories and 2,059,200 terminal decisions. All are already at 200 repetitions per start: the five nested additive policies (Random, Balanced, joint KG, adaptive KG, uniform KG), joint/adaptive exchangeable KG under both the original and range-based priors, and joint/adaptive KG under independent and cell-specific covariance variants with original priors (use the exact existing covariance definitions, not these descriptive names as a new parameterization).
 
-## Stage P0: read-only admission check (ready now)
+## Stage P0: read-only admission check (passed on execution host)
 
 Pull the repository and run this committed preflight on the machine with the original replay archives:
 
@@ -48,13 +48,13 @@ The script accepts overrides for the WP5h and WP5f archives and all three matric
 - ~/praise/praise-cao-sim/first_science/b1/planb_validation/results/b0001_original_policies_v1/01_baseline/seven_method_matrix.csv
 - ~/praise/wp3a_cmms_2026_11_27_v1/reference/primary.csv
 
-The script checks the exact pinned WP5f and WP5h source blobs; all three original input SHA-256 hashes and catalogue geometries; frozen plan, seed roots, repetitions and manifests; 12 WP5f regression source archives; all 540 WP5h raw block files and their SHA-256 hashes; path shape, charged starts, duplicate acquisitions, index validity, recommended methods, regret and PCS; archived numerical-audit values; recomputed aggregate and budget-wise means; and agreement with committed frozen aggregate, contrast and audit tables. It reports runtime versions for comparison. It does not rerun the previous regressions or simulate new acquisition paths. The old WP5h engine passed its synthetic self-test; the new archive validator passed pinned-source and synthetic valid/corrupted path tests. Full validation on the execution host is outstanding.
+The script checks the exact pinned WP5f and WP5h source blobs; all three original input SHA-256 hashes and catalogue geometries; frozen plan, seed roots, repetitions and manifests; 12 WP5f regression source archives; all 540 WP5h raw block files and their SHA-256 hashes; path shape, charged starts, duplicate acquisitions, index validity, recommended methods, regret and PCS; archived numerical-audit values; recomputed aggregate and budget-wise means; and agreement with committed frozen aggregate, contrast and audit tables. It reports runtime versions for comparison. It does not rerun the previous regressions or simulate new acquisition paths. The old WP5h engine passed its synthetic self-test; the new archive validator passed pinned-source and synthetic valid/corrupted path tests. Full validation on the execution host passed on 17 December 2026: 540 raw files, all 702 curve rows, exact Python/NumPy/SciPy version match.
 
-Admission criterion: CV200_PREFLIGHT_PASS. Share the output; if it fails, stop and diagnose the specific missing or mismatched item. If the original fresh CSV lives elsewhere, including the identical committed WP5f copy, pass --fresh with its path; the pinned hash must still match. No substitution by a reconstructed matrix. No automatic changes to the archive, branch or source files.
+Admission criterion: CV200_PREFLIGHT_PASS. Share the output; if it fails, stop and diagnose the specific missing or mismatched item. If the original fresh CSV lives elsewhere, pass --fresh with its path; the pinned hash must still match. No substitution by a reconstructed matrix. No automatic changes to the archive, branch or source files.
 
 ## Stage P1: core controls and structural robustness (first new production batch)
 
-Implement and validate these additions with the common design. Use the original application-specific priors and original definitions of the policies/ablation variants.
+The pilot runner is implemented in [p1.py](p1.py), with a frozen execution contract in [P1_PROTOCOL.md](P1_PROTOCOL.md). Use that protocol's --selftest and --pilot commands first, with three workers and one BLAS thread per worker. Do not execute --complete until the pilot gate passes. Use the original application-specific priors and original definitions of the policies/ablation variants.
 
 | New configuration | Primary comparison |
 |---|---|
@@ -97,4 +97,4 @@ Use per-initial-condition stratification (all starts equally weighted) and prese
 
 Require 200 accepted repetitions for every retained start/configuration/budget, no missing or duplicated episodes, complete manifest and input/code hashes, valid terminal scoring, reproducibility/regression checks, and independent summary validation. Retain all results in the new evidence package, including null and unfavorable outcomes. Before editing the manuscript, verify all updated numbers and claims against this single evidence register. Rebuild the experimental sections, tables, figures, appendices and conclusions around scientific questions rather than work-package chronology. Disclose the earlier exploratory development and the fact the design was consolidated after observing preliminary results; the final campaign is not prospective preregistration.
 
-**Current status:** P0 script prepared and locally syntax/synthetic tested. No production runners implemented or executed in this preparation step; no changes to the WP5h archive or manuscript. This preparation package is tracked in GitHub. P1 is conditional on successful P0 and runner-level validation. P3 scope remains to be approved.
+**Current status:** P0 passed on the execution host. P1 code and protocol prepared, locally self-tested and committed; the first real pilot block and host archive regressions are pending. No changes to the WP5h archive or manuscript. P3 scope remains to be approved.
