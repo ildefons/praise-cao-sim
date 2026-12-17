@@ -94,6 +94,6 @@ Require 200 accepted repetitions for every retained start/configuration/budget, 
 
 **Current status (17 December 2026):** P0 passed on the execution host. P1 completed all ten blocks (200 repetitions per start), and the uploaded archive passed independent verification. P1 is frozen; see [freeze record](p1_frozen/FREEZE.md) and [independent audit](p1_frozen/independent_audit.json). P2 completed all ten blocks and is frozen after independent summary and sampled selector verification; P3 completed all 130 nonbase blocks and passed independent verification. See the [P3 freeze record](p3_frozen/FREEZE.md) and [audit](p3_frozen/independent_audit.json). No changes to the WP5h archive or manuscript.
 
-## P4 and P5 | approved for host pilot
+## P4 and P5 | frozen 17 December 2026
 
-The [combined runner](p45.py) tests the three charged joint KG initializations on all primary references and reruns the nine scheduling policies on the balanced-run CMMS reference. Follow the [P4 and P5 protocol](P45_PROTOCOL.md) for pilot, production and evidence packaging. These stages remain separate from the range-based prior experiment. Keep P0 through P3 frozen.
+Both stages passed all ten host blocks and independent verification. See the [freeze record](p45_frozen/FREEZE.md), [audit](p45_frozen/independent_audit.json), [verifier](verify_p45_freeze.py) and [protocol](P45_PROTOCOL.md). The one-condition start remains the default. Equalizing scheduling run counts preserves the observed ordering of all nine policies. P0 through P5 are complete. The manuscript still requires consolidation against the frozen evidence.

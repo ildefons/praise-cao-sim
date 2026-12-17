@@ -1,0 +1,37 @@
+{
+  "status": "CV200_P45_AUDIT_PASS",
+  "manifest_sha256": "060debafd935e53b973ea1653da82b1d9133bd949450c3b477f00bf279bb0a06",
+  "verifier_sha256": "7eee607b1a5485375b2b40a34108193f5317751ed32a6fb743f10f038d152858",
+  "historical_source": "committed_recovered_matrix_export",
+  "cmms_source_sha256": "f146fff83bba95cc970faf96cc65ea3943f6508f48351d4a9389120e4aaaa4c2",
+  "fresh_source_sha256": "5c81f50af9fad98596f0eac17ec3e9afc7848661acf476740af48663119606a3",
+  "verified_rows": {
+    "aggregate": 27,
+    "curves": 345,
+    "block_means": 270,
+    "initialization": 9,
+    "contrasts": 33
+  },
+  "histories_and_terminals": {
+    "P4": [
+      26400,
+      328800
+    ],
+    "P5": [
+      360000,
+      936000
+    ]
+  },
+  "p4_files": 90,
+  "p5_files": 450,
+  "p4_joint_kg_actions": 2232000,
+  "p5_sample_paths": 450,
+  "p5_sample_actions": 28350,
+  "finite_posterior_decisions": 796800,
+  "maximum_discrepancies": {
+    "score": 5.551115123125783e-17,
+    "mse": 4.85722573273506e-17,
+    "variance": 2.0816681711721685e-17,
+    "posterior_gap": 2.7755575615628914e-17
+  }
+}
