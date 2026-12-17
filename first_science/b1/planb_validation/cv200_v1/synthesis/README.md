@@ -2,6 +2,8 @@
 
 Scientific synthesis for PRAISE v0.314 · 17 December 2026 · [Frozen evidence through P5](https://github.com/ildefons/praise-cao-sim/tree/f8f5702ca88aaa8e83ba4a6b3ac59b1197f13ee8/first_science/b1/planb_validation/cv200_v1)
 
+[Whole-paper review, proposed abstract and appendix decisions](whole_paper_review.md)
+
 **Keep the paper centered on how knowledge of operating conditions changes comparative decisions.** A practitioner can use the same descriptors to cover distinct conditions, infer unobserved losses and reason about effects shared by methods. The evidence separates these uses. In particular, lower mean squared error across the candidate methods can still lead to a worse choice under a fixed budget.
 
 The clearest test is scheduling. Joint KG with factor identities reduces average regret by 53.4% relative to exchangeable KG. Using identities only to break acquisition ties already recovers much of that gain. Both approaches reach the illustrative target at 43 evaluations. Forcing a complementary second start, however, spends six more evaluations before KG can act and raises average regret by 11.3%. The timing and purpose of the additional coverage matter.
